@@ -1,1 +1,4 @@
-VXNlci1hZ2VudDogKgpBbGxvdzogLwoKU2l0ZW1hcDogaHR0cHM6Ly90cmFuc2Zvcm1hY2lvbmVzbW9yZXRhLmNvbS9zaXRlbWFwLnhtbAo=
+User-agent: *
+Allow: /
+
+Sitemap: https://transformacionesmoreta.com/sitemap.xml
